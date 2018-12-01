@@ -2,6 +2,8 @@ Welcome to the Linux wiki!
 1.实现创建用户的有 useradd
 2.实现删除用户的有 userdel
 3.实现修改用户密码的有 passwd
+***
+
 4.实现修改用户信息的有 usermod
 5.实现创建组的有 groupadd
 6. 实现删除组的有 groupdel
