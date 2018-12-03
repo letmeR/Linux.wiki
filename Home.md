@@ -130,10 +130,10 @@ Welcome to the Linux wiki!
 43. 实现查询系统在线用户的命令是 who w
 ***
 
-44. 实现从普通用户fsp切换到root用户的命令有 su ；su root
+**44**. 实现从普通用户fsp切换到root用户的命令有 su ；su root
 ***
 
-45. 实现查询系统进程状态的有 ps ps-ef ps-aux top
+**45**. 实现查询系统进程状态的有 ps ps-ef ps-aux top
 ***
 
 46. 对进程优先级表述正确的有 nice值数值越小，优先级越高 ； 仅root用户有权使用负值 ；普通用户仅能往低优先级调整
