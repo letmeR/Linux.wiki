@@ -40,13 +40,13 @@ Welcome to the Linux wiki!
 13. 实现查询系统全部进程的动态状态的有 ps -A  ps aux ps-ef
 ***
 
-**14**. 实现查询系统全部进程的瞬间状态的有 ps
+**14**. 实现查询系统全部进程的瞬间状态的有 ps -ef
 ***
 
-15. 可通过PID进行终止进程的有 kill  kill -9（sigkill）
+15. 可通过PID进行终止进程的有 kill 
 ***
 
-16. 可通过进程名进行终止进程的有 killall  pkill
+16. 可通过进程名进行终止进程的有 killall 
 ***
 
 17.可通过____调整马上运行进程的优先级。nice
@@ -55,7 +55,7 @@ Welcome to the Linux wiki!
 18. 可通过____调整已运行进程的优先级。 renice
 ***
 
-19. 实现终止前台进程的有 ctrl + c
+19. 实现终止前台进程的有 ctrl + c 或d或z  最佳c
 ***
 
 20. 实现将前台进程暂停并放置后台的有 ctrl + z
@@ -79,13 +79,13 @@ Welcome to the Linux wiki!
 26. 将后台暂停进程恢复为后台运行进程的命令是 bg
 ***
 
-27. 提供在固定时间执行指定任务的服务为 cron
+27. 提供在固定时间执行指定任务的**服务**为 crond
 ***
 
-28. 提供在指定时间执行某个任务的服务为 at
+28. 提供在指定时间执行某个任务的**服务**为 atd
 ***
 
-29. 可查询系统主机名的命令为 hostname
+29. 可查询系统主机名的命令为 hostname uname
 ***
 
 30. 可查询系统内存状态的命令为 free
@@ -130,7 +130,7 @@ Welcome to the Linux wiki!
 43. 实现查询系统在线用户的命令是 who w
 ***
 
-**44**. 实现从普通用户fsp切换到root用户的命令有 su ；su root
+**44**. 实现从普通用户fsp切换到root用户的命令有 su ；su root ；su-
 ***
 
 **45**. 实现查询系统进程状态的有 ps ps-ef ps-aux top
