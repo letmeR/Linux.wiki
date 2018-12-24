@@ -37,8 +37,7 @@ Welcome to the Linux wiki!
 12. 实现从root用户切换到普通用户fsp的有 su fsp
 ***
 
-13. 实现查询系统全部进程的动态状态的有 ps -A  ps aux ps-ef
-***
+13. 实现查询系统全部进程的动态状态的有 top
 
 **14**. 实现查询系统全部进程的瞬间状态的有 ps -ef
 ***
